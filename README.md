@@ -10,12 +10,12 @@ A red modification of **Android-x86 4.4-r1** by **Owopi and Ultra**.
 - Red isolinux boot menu
 
 ## ISO
-The ISO is 360,710,144 bytes, too large for a normal Git commit (100 MB limit), so it is split into 4 parts in the Release / repository:
-`android-red-edition-4.4.iso.part00` … `part03` (90 MiB, 90 MiB, 90 MiB, ~74 MiB).
+The ISO is 360,710,144 bytes, too large for a normal Git commit (100 MB limit), so it is split into 18 parts in Release v1:
+`android-red-edition-4.4.iso.part00` … `part17` (20 MB each, last part 4 MB). Download all 18 parts, then join them into one ISO.
 
 Join the parts:
 - Linux/macOS: `cat android-red-edition-4.4.iso.part* > android-red-edition-4.4.iso`
-- Windows: `copy /b android-red-edition-4.4.iso.part00+android-red-edition-4.4.iso.part01+android-red-edition-4.4.iso.part02+android-red-edition-4.4.iso.part03 android-red-edition-4.4.iso`
+- Windows: `copy /b android-red-edition-4.4.iso.part00+android-red-edition-4.4.iso.part01+...+android-red-edition-4.4.iso.part17 android-red-edition-4.4.iso (all 18 parts in order)`
 
 SHA-256 of the joined ISO: `0fe62473d6f8f232318bccf9efa82de2dd821aa2e8f3d7457aaedd83855db151`
 
