@@ -10,8 +10,14 @@ A red modification of **Android-x86 4.4-r1** by **Owopi and Ultra**.
 - Red isolinux boot menu
 
 ## ISO
-The ISO is 360,710,144 bytes, too large for a normal Git commit (100 MB limit).
-SHA-256: `0fe62473d6f8f232318bccf9efa82de2dd821aa2e8f3d7457aaedd83855db151`
+The ISO is 360,710,144 bytes, too large for a normal Git commit (100 MB limit), so it is split into 4 parts in the Release / repository:
+`android-red-edition-4.4.iso.part00` … `part03` (90 MiB, 90 MiB, 90 MiB, ~74 MiB).
+
+Join the parts:
+- Linux/macOS: `cat android-red-edition-4.4.iso.part* > android-red-edition-4.4.iso`
+- Windows: `copy /b android-red-edition-4.4.iso.part00+android-red-edition-4.4.iso.part01+android-red-edition-4.4.iso.part02+android-red-edition-4.4.iso.part03 android-red-edition-4.4.iso`
+
+SHA-256 of the joined ISO: `0fe62473d6f8f232318bccf9efa82de2dd821aa2e8f3d7457aaedd83855db151`
 
 **QEMU boot has not been tested yet.** Do not claim it boots to home until tested.
 
